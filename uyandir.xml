@@ -1,0 +1,5 @@
+<Response>
+  <Say language="tr-TR">Uyan! Ekranda izlediğiniz koşul gerçekleşti.</Say>
+  <Pause length="2"/>
+  <Say language="tr-TR">Tekrar ediyorum. Uyan!</Say>
+</Response>
